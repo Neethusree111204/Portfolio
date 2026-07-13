@@ -2,19 +2,18 @@
 
 **Frontend developer in training @ TAP Academy, Bangalore** — building with HTML, CSS & AI tools.
 
-🔗 **Live Portfolio:** https://neethusree111204.github.io/portfolio/
+🔗 **Live Portfolio:** https://neethusree111204.github.io/Portfolio/
 
 ## 🧭 What's inside
-- **Hero section** — who I am in one line, with a live "projects shipped" progress meter
-- **About section** — my story, focus, and a favorite quote
-- **Skills section** — HTML · CSS · JS · Core Java · Spring · Hibernate · SQL, presented as a sticky-note skill board plus proficiency bars
+- **About section** —I'm a passionate Full Stack Developer in training, working across HTML/CSS/JS on the front end and Java, Spring, Hibernate and SQL on the back end. I like projects that force me to touch every layer — UI, logic, data — because that's where the real learning happens.
+- **Skills section** — HTML · CSS · JS · Core Java · SQL
 - **Projects section** — grid linking all 10 planned builds (live links unlock as each ships)
 - **Contact section** — email, phone, and socials
 
 ## 🗂 My 10 Projects
 | # | Project | Live | Code |
 |---|---------|------|------|
-| 1 | Portfolio | https://neethusree111204.github.io/portfolio/ | https://github.com/Neethusree111204/portfolio |
+| 1 | Portfolio | https://neethusree111204.github.io/Portfolio/ | https://github.com/Neethusree111204/Portfolio |
 | 2 | E-commerce Website | https://neethusree111204.github.io/E-Commerce/ | https://github.com/Neethusree111204/E-Commerce |
 | 3 | Food Delivery App | _coming soon_ | _coming soon_ |
 | 4 | Product Landing Page | https://neethusree111204.github.io/LandingPage/ | https://github.com/Neethusree111204/LandingPage |
