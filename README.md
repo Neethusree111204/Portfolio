@@ -15,7 +15,7 @@
 |---|---------|------|------|
 | 1 | Portfolio | https://neethusree111204.github.io/Portfolio/ | https://github.com/Neethusree111204/Portfolio |
 | 2 | E-commerce Website | https://neethusree111204.github.io/E-Commerce/ | https://github.com/Neethusree111204/E-Commerce |
-| 3 | Food Delivery App | https://neethusree111204.github.io/FoodDelivery/) | https://github.com/Neethusree111204/FoodDelivery) |
+| 3 | Food Delivery App | https://neethusree111204.github.io/FoodDelivery/ | https://github.com/Neethusree111204/FoodDelivery |
 | 4 | Product Landing Page | https://neethusree111204.github.io/LandingPage/ | https://github.com/Neethusree111204/LandingPage |
 | 5 | TAP Academy Clone | _coming soon_ | _coming soon_ |
 | 6 | College Fest Landing Page | _coming soon_ | _coming soon_ |
